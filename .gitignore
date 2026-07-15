@@ -1,0 +1,44 @@
+# Root-level .gitignore for Noted project
+
+# Compiled binaries and executables
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.a
+
+# Local scripts (Windows batch files)
+*.bat
+*.cmd
+*.ps1
+
+# SSL/TLS certificates and keys - NEVER commit these!
+*.pem
+*.key
+*.crt
+*.cert
+.https/
+
+# Web server authentication
+.htpasswd
+*.htpasswd
+
+# Node modules (already excluded in NoteFront/.gitignore, but just in case)
+node_modules/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+*.log

@@ -1,0 +1,48 @@
+.visual {
+  width: 100%;
+  height: 100%;
+}
+.visual__content {
+  height: calc(85vh - 15px);
+  /* width: calc(95vw - 210px); */
+  min-width: calc(100% - 5px);
+  background-color: rgba(10, 66, 66, 0.61);
+  margin: 15px auto 0 auto;
+  padding: 0;
+}
+.markdownContainer {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+.mermaid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mermaid {
+  width: auto;
+  height: 80%;
+  transition: transform 0.3s ease;
+}
+.mermaid:hover {
+  cursor: pointer;
+}
+.resizeMermaid {
+  display: flex;
+  align-items: center; /* Centrage vertical */
+  justify-content: center; /* Centrage horizontal */
+  height: 100vh; /* Hauteur de 100 % de la fenêtre de visualisation */
+  flex-direction: row;
+}
+
+.resizeBar {
+  cursor: ew-resize;
+  background-color: var(--color-light);
+  width: 5px;
+  height: 100%;
+}
+
+.codeEdictorContainer  {
+  width: 100%;
+}

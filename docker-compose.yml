@@ -1,0 +1,82 @@
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-change_me_strong_password}
+      MYSQL_USER: ${DB_USER:-root}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-change_me_strong_password}
+      MYSQL_DATABASE: Note
+    volumes:
+      - mysql_data:/var/lib/mysql
+    ports:
+      - '3306:3306'
+    restart: always
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      timeout: 20s
+      retries: 10
+    networks:
+      - network
+      
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: backend
+    ports:
+      - '5000:8080'
+    restart: always
+    depends_on:
+      - mysql
+    environment:
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_USER: ${DB_USER:-root}
+      DB_PASSWORD: ${DB_PASSWORD:-change_me}
+      DB_NAME: Note
+      PORT: 8080
+      GIN_MODE: release
+      FIREBASE_CREDENTIALS_PATH: ./firebase-credentials.json
+    volumes:
+      - ./backend/firebase-credentials.json:/app/firebase-credentials.json:ro
+    networks:
+      - network
+
+  frontend:
+    environment:
+      VITE_BASE_URL_API: ${VITE_BASE_URL_API:-http://localhost:8080}
+    networks:
+      - network
+    restart: always
+    depends_on:
+      backend:
+        condition: service_healthyteFront
+      dockerfile: Dockerfile
+    networks:
+      - network
+    restart: always
+      
+  nginx:
+    # image: deuwi/note:dot-nginx
+    build:
+      context: ./Nginx
+      dockerfile: Dockerfile
+    container_name: NginxAuth
+    depends_on:
+      - frontend
+    ports:
+      - '8080:80'
+      - '443:443'  # Expose HTTPS port
+    restart: always
+    networks:
+      - network
+
+      
+networks:
+  network:
+    driver: bridge
+
+volumes:
+  mysql_data:

@@ -1,0 +1,29 @@
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Uploaded files
+uploads/
+*.log
+
+# Firebase credentials - NEVER commit these!
+firebase-credentials.json
+noted-422215.json
+noted-422215.json.bak
+*.serviceAccountKey.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OS
+.DS_Store
+Thumbs.db

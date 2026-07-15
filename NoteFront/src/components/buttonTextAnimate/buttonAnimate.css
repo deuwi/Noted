@@ -1,0 +1,43 @@
+.buttonTextAnimate {
+  display: flex;
+  padding: 2px;
+  margin: 25px 0.4em;
+  color: var(--color-white);
+  height: 25px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  overflow: hidden;
+  transition: 0.5s;
+  font-size: 1.2em;
+  border-radius: 0.5em;
+  background: var(--color-fluo);
+  width: "auto";
+  padding: 0 0.3em;
+  display: flex;
+  justify-content: center;
+  text-decoration: none;
+  border: none;
+}
+.buttonTextAnimate > * {
+  font-size: 0.6rem;
+  text-align: center;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  overflow: hidden;
+  white-space: nowrap;
+  margin: auto 0;
+  width: 100%;
+}
+.buttonTextAnimate_img {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: 100%;
+  width: 100%;
+  margin: auto auto;
+  object-fit: contain;
+}

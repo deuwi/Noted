@@ -1,0 +1,54 @@
+.global_input:focus {
+  border: none;
+  outline: 1px solid var(--color-second);
+}
+.toolbutton {
+  max-height: 25px; /* Limit height to not exceed the button */
+  max-width: 25px; /* Limit width to not exceed the button */
+  display: block; /* Remove extra space below the image */
+  position: relative; /* Absolute positioning to fit within the button */
+  /* background-color: var(--color-second); */
+  border: none;
+  border-radius: 0.2rem;
+  color: var(--font-color-light);
+  transition: all 0.2s ease;
+}
+.toolbutton > img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+
+.toolbutton:hover {
+  background-color: var(--color-light-opacity);
+  color: var(--color-second);
+}
+.toolbutton svg {
+  color: var(--font-color-light);
+  transition: color 0.2s ease;
+}
+.toolbutton:hover svg {
+  color: var(--color-second);
+}
+.cancelButton {
+  background-color: var(--color-dark-light);
+}
+
+/* .treeHeader {
+  height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+
+} */
+.treeButtonContainer {
+  height: 40px;
+  width: auto;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1em;
+  padding: 5px;
+}

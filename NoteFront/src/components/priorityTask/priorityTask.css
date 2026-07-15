@@ -1,0 +1,33 @@
+.priorityTask {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px 0;
+  width: 25px;
+}
+.priorityImg {
+  max-width: 25px;
+  max-height: 25px;
+}
+.priorityImg:hover {
+  cursor: pointer;
+  background-color: var(--color-second);
+  border-radius: 50%;
+}
+.priorityImg_high {
+  transform: rotate(-90deg);
+}
+.priorityImg_high:hover {
+  cursor: pointer;
+  background-color: rgba(228, 125, 118, 0.75);
+  border-radius: 50%;
+}
+.priorityImg_low {
+  transform: rotate(90deg);
+}
+.priorityImg_low:hover {
+  cursor: pointer;
+  background-color: var(--color-fluo);
+  border-radius: 50%;
+}

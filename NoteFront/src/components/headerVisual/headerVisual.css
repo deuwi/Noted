@@ -1,0 +1,150 @@
+.header-visual {
+  /* height: 100%; */
+  /*  */
+  position: relative;
+  z-index: 700;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 40px;
+  align-items: center;
+  gap: 10px;
+}
+
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.lifelineInputName {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: auto;
+  overflow: hidden;
+}
+
+.truncate-text {
+  display: flex;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  align-items: center;
+  flex-shrink: 1;
+  min-width: 0;
+  max-width: 30%;
+}
+
+.truncate-text .note_name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.nameToInput {
+  color: var(--font-color);
+  height: 30px;
+  width: auto;
+  max-width: 40%;
+  min-width: 150px;
+  margin: 15px;
+  padding: 5px 15px;
+  font-size: 1.2em;
+  outline: none;
+  border: none;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-blend-mode: overlay;
+  background: var(--color-white);
+  border-radius: 15px;
+  transition: box-shadow 0.2s ease, border 0.2s ease;
+}
+.nameToInput:hover {
+  box-shadow: var(--box-shadow2);
+  text-shadow: var(--text-shadow-light);
+  border-radius: 15px;
+  border-left: 2px solid var(--color-second);
+  border-right: 2px solid var(--color-second);
+}
+.nameToInput:focus {
+  border-left: 3px solid var(--color-second);
+  border-right: 3px solid var(--color-second);
+  border-radius: 15px;
+}
+#react-select-3-listbox {
+  /* overflow: hidden; */
+  /* background: var(--color-light);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-blend-mode: overlay;
+    border: 2px solid var(--color-dark) ; */
+  box-shadow: var(--box-shadow);
+  /* color: var(--font-color-light); */
+}
+.utilsHeader {
+  display: grid;
+  grid-template-columns: 5fr 3fr 1fr;
+  /* flex-direction: row;
+  align-items: center; */
+
+  justify-content: end;
+  margin-right: 15px;
+  gap: 10px;
+  grid-area: sidebar;
+  height: 100%;
+}
+
+/* .utilsHeader > div > div:hover {
+  box-shadow: var(--box-shadow2);
+  text-shadow: none;
+  color: var(--font-color);
+} */
+/* .utilsHeader > div > div > .css-4xgw5l-IndicatorsContainer2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  background: var(--color-background) url("/noise.avif");
+  background-repeat: repeat;
+  background-size: contain;
+  background-blend-mode: overlay;
+
+  box-shadow: var(--box-shadow-inset2);
+  margin: auto 5px;
+  z-index: 900;
+} */
+/* .css-4xgw5l-IndicatorsContainer2 > .css-1xc3v61-indicatorContainer > * {
+  color: var(--font-color-light);
+  z-index: 1000;
+}
+.css-4xgw5l-IndicatorsContainer2 > .css-1xc3v61-indicatorContainer > *:hover {
+  color: var(--color-white);
+  color: var(--color-fluo);
+} */
+.separator {
+  color: var(--color-second);
+  padding: 0 5px;
+  display: flex;
+  align-items: center;
+}
+.lifelineContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--font-color-light);
+  padding: 0 5px;
+  text-wrap: nowrap;
+  object-fit: contain;
+}

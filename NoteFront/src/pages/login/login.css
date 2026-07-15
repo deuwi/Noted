@@ -1,0 +1,104 @@
+.mainLogin {
+  --height-form: 300px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+}
+.decorationLogin {
+  height: 100vh;
+  min-width: 20px;
+  width: 200px;
+  background-repeat: repeat;
+  background-size: contain;
+  background-blend-mode: overlay;
+  background: var(--color-background) url("/noise.avif");
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+.containePacklock {
+  margin: 0 -50px 0 0;
+  background-color: var(--color-white);
+  border-radius: 50%;
+}
+.padlock {
+  height: 100px;
+  width: 100px;
+}
+.containerLogin {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.formLogin {
+  display: grid;
+  gap: 20px;
+}
+.formLogin__title {
+  color: var(--color-white);
+}
+.containerLogin__form {
+  height: var(--height-form);
+  width: var(--height-form);
+  background-repeat: repeat;
+  background-size: contain;
+  background-blend-mode: overlay;
+  background: var(--color-background) url("/noise.avif");
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 25px;
+  padding: 25px;
+}
+.containerInput {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.formLogin__input {
+  color: var(--font-color-light);
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  background-color: var(--color-white);
+  border-radius: 15px;
+  height: 30px;
+  border: none;
+  outline: none;
+  padding: 0 0 0 10px;
+  overflow: hidden;
+}
+.inputs {
+  background-color: var(--color-fluo);
+}
+
+.formLogin__input:focus {
+  box-shadow: inset 0px 0px 5px 0px var(--color-dark);
+}
+.formLogin__button_container {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+.formLogin__button {
+  color: var(--font-color);
+  background-color: var(--color-white);
+}
+
+.hoverInputParent {
+  animation-play-state: paused;
+  animation: widthIn 0.5s ease-in-out forwards;
+}
+
+@keyframes widthIn {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}

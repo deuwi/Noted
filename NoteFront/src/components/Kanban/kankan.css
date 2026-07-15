@@ -1,0 +1,106 @@
+.containerNoteSelect__visual__kanban {
+  border: 1px solid var(--color-light);
+  max-width: calc(100% - 20px);
+  margin: 0 20px 20px 0;
+  height: calc(100% - 140px);
+  display: grid;
+  grid-template-columns: 6fr 1fr;
+  position: relative;
+  overflow-y: scroll;
+}
+
+.containerNoteSelect__visual__kanban__lists {
+  position: absolute;
+  display: flex;
+  height: auto;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.containerNoteSelect__visual__kanban__lists__list__title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: calc(100% - 20px);
+  padding: 15px 0;
+  font-size: large;
+  font-weight: 600;
+}
+
+.containerNoteSelect__visual__kanban__lists__list__title__button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  vertical-align: middle;
+  padding: 2px;
+  color: var(--color-white);
+  font-size: 0.7rem;
+  font-weight: 800;
+  background: var(--color-dark) url("/noise.avif");
+  background-repeat: repeat;
+  background-size: contain;
+  background-blend-mode: multiply;
+  height: 25px;
+  min-width: 25px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.containerNoteSelect__visual__kanban__lists__list__title__button > img {
+  margin: auto;
+}
+.containerNoteSelect__visual__kanban__lists__list {
+  width: 15rem;
+  height: 100%;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid var(--color-light);
+  border-radius: 15px;
+  background-color: var(--color-light);
+  opacity: 1;
+  padding: 5px;
+}
+
+.containerNoteSelect__visual__kanban__button-container {
+  position: fixed;
+  /* top: 0; */
+  right: 20px;
+  display: flex;
+  justify-content: end;
+  grid-column: 2;
+  grid-row: 1; /* Ajout */
+}
+
+/* .containerNoteSelect__visual__kanban__lists__list__title__textInput {
+    height: 100%;
+    width: 100%;
+    border: 1px solid var(--color-light);
+    margin-right: 10px;
+    border-radius: 15px;
+} */
+.containerNoteSelect__visual__kanban__lists__list__title__textInput > textarea,
+.containerNoteSelect__visual__kanban__lists__list__title__textInput
+  > textarea:focus,
+.containerNoteSelect__visual__kanban__lists__list__title__textInput {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  /* width: 80%; */
+  height: 100%;
+  font-size: large;
+  padding: 0 10px;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+.containerNoteSelect__visual__kanban__lists__list__title__textInput > textarea {
+  width: 85%;
+}
+.containerNoteSelect__visual__kanban__tasks {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}

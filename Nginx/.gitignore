@@ -1,0 +1,20 @@
+.https
+
+# SSL/TLS certificates and keys - NEVER commit these!
+*.pem
+*.key
+*.crt
+*.cert
+
+# Web server authentication
+.htpasswd
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Local scripts
+*.bat
+*.cmd

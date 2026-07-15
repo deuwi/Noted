@@ -1,0 +1,107 @@
+[  
+    {
+        "label": "HTML",
+        "value": "21"
+    },
+    {
+        "label": "JSON",
+        "value": "22"
+    },
+    {
+        "label": "SCSS",
+        "value": "23"
+    },
+    {
+        "label": "LESS",
+        "value": "24"
+    },
+    {
+        "label": "CSS",
+        "value": "25"
+    },
+    {
+        "label": "JavaScript",
+        "value": "26"
+    },
+    {
+        "label": "TypeScript",
+        "value": "27"
+    },
+    {
+        "label": "XML",
+        "value": "28"
+    },
+    {
+        "label": "PHP",
+        "value": "29"
+    },
+    {
+        "label": "C#",
+        "value": "30"
+    },
+    {
+        "label": "C++",
+        "value": "31"
+    },
+    {
+        "label": "Razor",
+        "value": "32"
+    },
+    {
+        "label": "Markdown",
+        "value": "33"
+    },
+    {
+        "label": "Diff",
+        "value": "34"
+    },
+    {
+        "label": "Java",
+        "value": "35"
+    },
+    {
+        "label": "VB",
+        "value": "36"
+    },
+    {
+        "label": "Batch",
+        "value": "37"
+    },
+    {
+        "label": "Pug",
+        "value": "38"
+    },
+    {
+        "label": "F#",
+        "value": "39"
+    },
+    {
+        "label": "Lua",
+        "value": "40"
+    },
+    {
+        "label": "Powershell",
+        "value": "41"
+    },
+    {
+        "label": "Python",
+        "value": "42"
+    },
+    {
+        "label": "SASS",
+        "value": "43"
+    },
+    {
+        "label": "Objective-C",
+        "value": "44"
+    },
+    {
+        "label": "R",
+        "value": "45"
+    },
+    {
+        "label": "Kanban",
+        "value": "46"
+    }
+    
+]
